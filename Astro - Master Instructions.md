@@ -6,7 +6,7 @@ cssclasses:
 
 ## Session Planning Criteria
 
-- Current targets: [Astro Targets.md](https://github.com/iamthomasbishop/AstroStuff/blob/main/Astro%20Targets.md) (include but don't necessarily limit to these)
+- Current targets: [Astro Projects](https://astro-projects-web.vercel.app/) (include but don't necessarily limit to these)
 - Gear: see 'Gear' section
 - Types of objects
 	- Primary (Config. A): DSOs (in order of priority) → nebulae, galaxies, globular clusters if not much else is available

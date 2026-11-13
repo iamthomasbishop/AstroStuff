@@ -28,3 +28,22 @@
 > - Location: home
 > - Preferences for this session: 
 > ```
+
+> [!neutral] Add data to datasheets
+> ```plaintext
+> Please add the following data to my [Google Sheet](https://docs.google.com/spreadsheets/d/12P3IJaXhCIL51TodPO29d7DapRds4DTpQvleU6lDBD8/edit?gid=1#gid=1) (see instructions at end of prompt):
+> 
+> **Session Date:** Yesterday
+> 
+> **Target:** 
+> - HO: 
+> - SO: 
+> - UV-IR: 
+>   
+> **Instructions**
+> 1. Find sheet/page that corresponds to each target listed above.
+> 2. Add new row for chosen session date.
+> 3. Add values for each filter as described above (if empty, leave empty in sheet).
+> 
+> Note: In the sheet, HO is sometimes labeled as "Ha-OIII" and SO as "SO".
+> ```
