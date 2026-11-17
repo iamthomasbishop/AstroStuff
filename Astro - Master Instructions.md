@@ -6,8 +6,8 @@ cssclasses:
 
 ## Session Planning Criteria
 
-- Current targets: [Astro Projects](https://astro-projects-web.vercel.app/) (include but don't necessarily limit to these)
-- Gear: see 'Gear' section
+- Current Projects: see [Astro Projects](https://astro-projects-web.vercel.app/projects?order=reversed) for info and data on projects and session
+- Gear: see *Gear* section
 - Types of objects
 	- Primary (Config. A): DSOs (in order of priority) → nebulae, galaxies, globular clusters if not much else is available
 	- Planetary (Config. B for imaging, Config. C for visual): solar system
@@ -15,9 +15,9 @@ cssclasses:
 - Horizon and alt-az constraints:
 	- Important: Estimate somewhat conservatively because horizon values may be inexact
 	- Objects ideally should be above horizon for ≥ 2 hours during imaging window
-	- See 'Locations' for horizon data
+	- See *Locations* for horizon data
 	- Preference for E-SSW window when location is 'Home', unless object is high enough to avoid horizon clipping. Avoid the north almost entirely. 
-- Object size: minimum 1 arcmin (roughly the size of the Ring Nebula), maximum ~40 arcmin or around the size of Triangulum
+- Object size: prioritize objects based on field-of-view (see *Gear* section)
 - Moon proximity: avoid the moon when it’s in play unless you have any strong contenders for narrowband imaging
 - Avoid the need for rotation, especially after ~11pm
 
